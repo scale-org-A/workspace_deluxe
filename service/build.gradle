@@ -347,7 +347,7 @@ dependencies {
 	implementation 'org.apache.kafka:kafka-clients:2.1.0'
 	implementation 'org.ini4j:ini4j:0.5.2'
 	implementation 'org.mongodb:bson:4.11.1'
-	implementation 'org.mongodb:bson-record-codec:4.11.1'
+	implementation 'org.mongodb:bson-record-codec:5.17.0'
 	implementation 'org.mongodb:mongodb-driver-core:4.11.1'
 	implementation 'org.mongodb:mongodb-driver-sync:4.11.1'
 	implementation 'org.slf4j:slf4j-api:1.7.30'
