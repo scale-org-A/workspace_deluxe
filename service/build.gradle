@@ -349,7 +349,7 @@ dependencies {
 	implementation 'org.mongodb:bson:4.11.1'
 	implementation 'org.mongodb:bson-record-codec:4.11.1'
 	implementation 'org.mongodb:mongodb-driver-core:4.11.1'
-	implementation 'org.mongodb:mongodb-driver-sync:4.11.1'
+	implementation 'org.mongodb:mongodb-driver-sync:5.17.0'
 	implementation 'org.slf4j:slf4j-api:1.7.30'
 	
 	// ### Server dependencies for java_common JsonServerServlet & WorkspaceServer ###
